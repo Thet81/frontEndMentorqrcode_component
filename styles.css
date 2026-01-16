@@ -1,14 +1,13 @@
 /*style.css*/
-
-.attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-
-  /*  .container {
-      display: flex;
-      flex-direction: column;
-    }*/
-    body {
+   body {
       background: hsl(212, 45%, 89%);
+    }
+
+  .attribution { 
+    font-size: 17px; text-align: center; 
+  }
+  .attribution a { 
+    color: hsl(228, 45%, 44%);
     }
     img {
       width: 95%;
@@ -18,8 +17,9 @@
     .container{
       max-width: 400px;
       display: flex;
+      height: 70%;
       flex-direction: column;
-      margin: 0 auto;
+      margin: 3rem auto;
       border:1px solid hsl(212, 45%, 89%);
       text-align: center;
       background: hsl(0,0%,100%);
@@ -28,13 +28,23 @@
     }
 
     p {
-      font-size: 15px;
+      font-size: 20px;
       font-weight: 400;
       color:hsl(216, 15%, 48%);
-      padding: 10px;
+      font-family: Outfit;
     }
 
     h1 {
       font-weight: 400;
       font-family: Outfit;
+    }
+
+    @media screen and (max-width: 375px) {
+      h1{
+        font-size: 25px;
+      }
+
+      .container {
+        height: 80%;
+      }
     }
